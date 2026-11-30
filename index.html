@@ -4,24 +4,95 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SKIP THE LINE.</title>
+  <title>Local Delivery Service</title>
   <style>
+    * { box-sizing: border-box; }
     body {
-      background: #11251b;
-      color: #f0c879;
+      margin: 0;
       font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 40px 16px;
+      background: #f5f7f5;
+      color: #222;
+      line-height: 1.5;
     }
-    h1 { font-size: 36px; }
-    p { color: white; }
+    header {
+      background: #173d2b;
+      color: white;
+      padding: 48px 20px;
+      text-align: center;
+    }
+    h1 { margin: 0 0 12px; }
+    main { max-width: 700px; margin: auto; padding: 24px 16px; }
+    section {
+      background: white;
+      padding: 24px;
+      margin-bottom: 18px;
+      border-radius: 12px;
+    }
+    h2 { color: #173d2b; margin-top: 0; }
+    .price {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid #ddd;
+      padding: 12px 0;
+    }
+    .button {
+      display: block;
+      background: #173d2b;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer { text-align: center; padding: 24px; color: #555; }
   </style>
 </head>
 <body>
-  <h1>SKIP THE LINE.</h1>
-  <p>Festival Food Delivered to Your Campsite</p>
-  <h2>FLAT $10 DELIVERY</h2>
-  <p>Disco Pizza | Gilligan's</p>
-  <p>Coming Soon!</p>
+  <header>
+    <h1>Local Delivery Service</h1>
+    <p>Need something picked up? We bring it to you.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>What We Deliver</h2>
+      <p>Food, groceries, convenience-store items,
+      snacks, and everyday essentials.</p>
+      <p>Fast, convenient local pickup and delivery.</p>
+    </section>
+
+    <section>
+      <h2>Delivery Prices</h2>
+      <p>Sample rates — final prices coming soon.</p>
+      <div class="price">
+        <span>Up to 1 mile</span><strong>$5</strong>
+      </div>
+      <div class="price">
+        <span>Up to 3 miles</span><strong>$8</strong>
+      </div>
+      <div class="price">
+        <span>Up to 5 miles</span><strong>$11</strong>
+      </div>
+      <div class="price">
+        <span>Up to 10 miles</span><strong>$18</strong>
+      </div>
+      <p>Item costs are separate. Additional stops
+      or special requests may cost extra.</p>
+    </section>
+
+    <section>
+      <h2>Request a Delivery</h2>
+      <p>Tell us what you need, where to pick it up,
+      and where it needs to go.</p>
+      <a class="button" href="mailto:YOUR_EMAIL@example.com?subject=Delivery%20Request">
+        Request Delivery
+      </a>
+      <p>Ordering will be activated when contact
+      information is added.</p>
+    </section>
+  </main>
+
+  <footer>Local Delivery Service</footer>
 </body>
 </html>
