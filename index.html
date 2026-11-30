@@ -4,253 +4,105 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SKIP THE LINE - Festival Food Delivery</title>
-
+<title>SKIP THE LINE.</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-
+* { box-sizing: border-box; }
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background: #101a17;
+  background: #10271d;
   color: white;
-}
-
-header {
+  font-family: Arial, sans-serif;
   text-align: center;
-  padding: 35px 15px;
-  background: #193b2c;
-  border-bottom: 3px solid #f4c75e;
 }
-
-header h1 {
-  color: #f4c75e;
+header {
+  padding: 55px 20px 30px;
+}
+h1 {
+  color: #f4c86a;
   font-size: 38px;
-  margin: 0;
+  margin: 0 0 18px;
 }
-
-header p {
-  font-size: 17px;
+.tagline {
+  font-size: 18px;
+  line-height: 1.5;
 }
-
+.delivery {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #f4c86a;
+  color: #10271d;
+  border-radius: 30px;
+  font-size: 19px;
+  font-weight: bold;
+}
 main {
-  max-width: 650px;
+  max-width: 520px;
   margin: auto;
-  padding: 20px;
+  padding: 25px 18px 60px;
 }
-
 h2 {
-  color: #f4c75e;
+  font-size: 22px;
+  margin-bottom: 25px;
 }
-
 .restaurant {
   display: block;
   width: 100%;
-  padding: 22px;
-  margin: 15px 0;
-  border: 2px solid #f4c75e;
-  border-radius: 12px;
-  background: #203c30;
+  padding: 28px 15px;
+  margin: 18px 0;
+  background: #24523c;
   color: white;
-  font-size: 22px;
+  border: 2px solid #f4c86a;
+  border-radius: 14px;
+  font-size: 26px;
   font-weight: bold;
-  text-align: left;
   cursor: pointer;
 }
-
-.panel {
-  display: none;
-  background: #203c30;
-  padding: 20px;
-  border-radius: 12px;
-  margin-top: 20px;
-}
-
-label {
+.restaurant small {
   display: block;
-  margin-top: 15px;
-  font-weight: bold;
+  margin-top: 10px;
+  color: #f4c86a;
+  font-size: 15px;
+  font-weight: normal;
 }
-
-input, select, textarea {
-  width: 100%;
-  padding: 13px;
-  margin-top: 7px;
-  border-radius: 7px;
-  font-size: 16px;
-}
-
-.action {
-  background: #f4c75e;
-  color: #17251d;
-  border: none;
-  padding: 16px;
-  width: 100%;
-  border-radius: 8px;
-  font-size: 17px;
-  font-weight: bold;
-  margin-top: 20px;
-}
-
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #bbb;
+.restaurant:active {
+  background: #32694d;
 }
 </style>
 </head>
 <body>
 
+<header>
+  <h1>SKIP THE LINE.</h1>
+  <p class="tagline">
+    Festival Food Delivered to Your Campsite
+  </p>
+  <div class="delivery">
+    FLAT $10 DELIVERY
+  </div>
+</header>
+
 <main>
-
-<section id="home">
-  <h2>CHOOSE YOUR RESTAURANT</h2>
-
-  <p>Festival food delivered right to your campsite!</p>
+  <h2>Choose Your Restaurant</h2>
 
   <button class="restaurant"
-    onclick="chooseRestaurant('Disco Pizza')">
-    🍕 DISCO PIZZA →
+    onclick="selectRestaurant('Disco Pizza')">
+    Disco Pizza
+    <small>View Menu</small>
   </button>
 
   <button class="restaurant"
-    onclick="chooseRestaurant('Gilligan’s')">
-    🍔 GILLIGAN'S →
+    onclick="selectRestaurant('Gilligan\'s')">
+    Gilligan's
+    <small>View Menu</small>
   </button>
-</section>
-
-<section class="panel" id="ordering">
-
-  <h2 id="vendorTitle">Restaurant Menu</h2>
-
-  <p>Select your food below.</p>
-
-  <label for="food">Choose Your Food</label>
-  <select id="food">
-    <option value="">Menu coming soon</option>
-  </select>
-
-  <label for="quantity">Quantity</label>
-  <input id="quantity" type="number" min="1" value="1">
-
-  <h2>Your Campsite</h2>
-
-  <label for="campsite">Campsite Number</label>
-  <input id="campsite" placeholder="Enter campsite number">
-
-  <label for="landmark">Nearby Landmark</label>
-  <input id="landmark" placeholder="Tent color, stage, or road">
-
-  <label for="phone">Phone Number</label>
-  <input id="phone" type="tel" placeholder="Your phone number">
-
-  <h2>Delivery Time</h2>
-
-  <label for="delivery">Choose Delivery Time</label>
-  <select id="delivery">
-    <option>As soon as possible</option>
-    <option>Schedule a delivery</option>
-  </select>
-
-  <label for="instructions">Special Instructions</label>
-  <textarea id="instructions"
-    placeholder="Help your driver find you"></textarea>
-
-  <button class="action" onclick="reviewOrder()">
-    REVIEW MY ORDER
-  </button>
-
-  <button class="action" onclick="goBack()">
-    CHOOSE ANOTHER RESTAURANT
-  </button>
-
-</section>
-
-<section class="panel" id="confirmation">
-  <h2>YOUR ORDER</h2>
-  <div id="orderDetails"></div>
-</section>
-
-<section>
-  <h2>HOW IT WORKS</h2>
-  <p>1. Choose your restaurant.</p>
-  <p>2. Select your food.</p>
-  <p>3. Enter your campsite.</p>
-  <p>4. Choose delivery time.</p>
-  <p>5. Get your food delivered!</p>
-</section>
-
 </main>
 
-<footer>
-  SKIP THE LINE
-  <p>Festival Food Delivery</p>
-</footer>
-
 <script>
-
-const menus = {
-  "Disco Pizza": ["Menu coming soon"],
-  "Gilligan’s": ["Menu coming soon"]
-};
-
-function chooseRestaurant(name) {
-  document.getElementById("home").style.display = "none";
-  document.getElementById("ordering").style.display = "block";
-  document.getElementById("vendorTitle").textContent = name;
-
-  const food = document.getElementById("food");
-  food.innerHTML = "";
-
-  menus[name].forEach(item => {
-    const option = document.createElement("option");
-    option.textContent = item;
-    food.appendChild(option);
-  });
-
-  window.scrollTo(0, 0);
+function selectRestaurant(name) {
+  alert(name + " menu coming soon!");
 }
-
-function goBack() {
-  document.getElementById("ordering").style.display = "none";
-  document.getElementById("confirmation").style.display = "none";
-  document.getElementById("home").style.display = "block";
-}
-
-function reviewOrder() {
-  const restaurant = document.getElementById("vendorTitle").textContent;
-  const food = document.getElementById("food").value;
-  const quantity = document.getElementById("quantity").value;
-  const campsite = document.getElementById("campsite").value;
-  const landmark = document.getElementById("landmark").value;
-  const phone = document.getElementById("phone").value;
-  const delivery = document.getElementById("delivery").value;
-  const instructions = document.getElementById("instructions").value;
-
-  if (!campsite || !phone) {
-    alert("Please enter your campsite and phone number.");
-    return;
-  }
-
-  document.getElementById("orderDetails").textContent =
-    "Restaurant: " + restaurant +
-    "\nFood: " + food +
-    "\nQuantity: " + quantity +
-    "\nCampsite: " + campsite +
-    "\nLandmark: " + landmark +
-    "\nPhone: " + phone +
-    "\nDelivery: " + delivery +
-    "\nInstructions: " + instructions;
-
-  document.getElementById("ordering").style.display = "none";
-  document.getElementById("confirmation").style.display = "block";
-  window.scrollTo(0, 0);
-}
-
 </script>
 
 </body>
 </html>
-
